@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Emergency Request - BLOODLink</title><link rel="stylesheet" href="header-style.css"></head>
+<body class="header-body">
+<header class="header-page-top-red"><a class="header-back" href="index.html">←</a><h1 class="header-page-title">Emergency Request</h1><span style="font-size:32px">🚨</span></header>
+<main class="header-request-wrap"><form class="header-form" data-next="header-thankyou.html">
+<label class="header-request-label">Blood Type Needed</label><select class="header-request-select" required><option value="">Select</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option></select>
+<label class="header-request-label">Units Required</label><div class="header-stepper"><button type="button" class="header-stepper-btn header-stepper-minus">-</button><span class="header-stepper-num">1</span><button type="button" class="header-stepper-btn header-stepper-plus">+</button></div>
+<label class="header-request-label">Hospital / Location</label><input class="header-request-input" placeholder="Auto-detected GPS">
+<label class="header-request-label">Contact Number</label><input class="header-request-input" type="tel" required>
+<p class="header-urgent-note">URGENT : Request will be broadcasted<br>to all nearby donors</p>
+</form></main>
+<div class="header-request-bottom"><button class="header-request-bottom-btn" onclick="window.location.href='header-thankyou.html'">REQUEST NOW!!!</button></div>
+<script src="header-script.js"></script></body></html>

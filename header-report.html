@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Report a Concern - BLOODLink</title>
+<link rel="stylesheet" href="header-style.css">
+</head>
+<body class="header-body">
+
+<header class="header-top">
+  <div class="header-logo-wrap">
+    <div class="header-logo"><span class="header-logo-red">BLOOD<span class="header-logo-drop">🩸</span></span><span class="header-logo-black">Link</span></div>
+    <div class="header-logo-tag">Connecting donors, saving lives.</div>
+  </div>
+  <nav class="header-nav">
+    <a class="header-nav-link header-nav-link-active" href="header-dashboard-hospital.html">Dashboard</a>
+    <a class="header-nav-link" href="#">Requests</a>
+    <a class="header-nav-link" href="#">Donors</a>
+    <a class="header-nav-link" href="#">Blood stock</a>
+    <a href="header-login.html"><button class="header-logout" type="button">Log Out</button></a>
+  </nav>
+</header>
+
+<main class="header-main">
+  <h1 class="header-page-title">Report a Concern</h1>
+
+  <section class="header-white-card">
+
+    <div class="header-alert">
+      <span class="header-alert-icon">⚠</span>
+      <p class="header-alert-text">Your safety and privacy are our top priorities .Report any suspicious activity ,incorrect information or issues with matches</p>
+    </div>
+
+    <div class="header-two-col">
+      <!-- LEFT -->
+      <div class="header-box">
+        <h2 class="header-box-title">what are you reporting ?</h2>
+        <p class="header-box-sub">Select a category</p>
+
+        <label class="header-option"><input class="header-radio" type="radio" name="category"><span class="header-option-text">Incorrect Match Details</span></label>
+        <label class="header-option"><input class="header-radio" type="radio" name="category"><span class="header-option-text">Fake /Suspicious request</span></label>
+        <label class="header-option"><input class="header-radio" type="radio" name="category"><span class="header-option-text">Inappropriate Behaviour</span></label>
+        <label class="header-option"><input class="header-radio" type="radio" name="category"><span class="header-option-text">Technical Issue</span></label>
+        <label class="header-option"><input class="header-radio" type="radio" name="category"><span class="header-option-text">Privacy /Safety Concern</span></label>
+        <label class="header-option header-option-small"><input class="header-radio" type="radio" name="category"><span class="header-option-text">Other</span></label>
+      </div>
+
+      <!-- RIGHT -->
+      <form class="header-box header-form">
+        <h2 class="header-box-title">Describe the Issue</h2>
+        <textarea class="header-textarea" placeholder="Describe what happened including dates or messages"></textarea>
+
+        <h2 class="header-box-title header-upload-title">Upload Proof / Screenshots (Optional)</h2>
+        <label class="header-upload">
+          <input class="header-file" type="file" accept="image/*">
+          <span class="header-upload-icon">↑</span>
+          <span class="header-upload-text">Add photo or screenshot</span>
+        </label>
+        <p class="header-file-name"></p>
+
+        <button class="header-submit" type="submit">Submit Report</button>
+      </form>
+    </div>
+
+  </section>
+</main>
+
+<script src="header-script.js"></script>
+</body>
+</html>
